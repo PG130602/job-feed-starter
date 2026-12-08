@@ -1,0 +1,55 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+}
+
+header { background: #1e3a8a; color: white; padding: 20px 16px; }
+h1 { margin: 0; font-size: 24px; }
+#count { margin: 4px 0 0; color: #dbeafe; }
+
+main { max-width: 800px; margin: 0 auto; padding: 16px; }
+
+.filters { display: grid; gap: 12px; margin-bottom: 16px; }
+label { display: block; font-weight: bold; margin-bottom: 4px; }
+input, select {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #6b7280;
+  border-radius: 6px;
+}
+input:focus, select:focus, a:focus {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.jobs { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.job {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+.job h2 { margin: 0 0 4px; font-size: 18px; }
+.meta { margin: 0 0 12px; color: #374151; }
+.apply {
+  display: inline-block;
+  background: #1d4ed8;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.apply:hover { background: #1e40af; }
+
+#status { text-align: center; color: #374151; }
+#status.error { color: #b91c1c; font-weight: bold; }
+
+@media (min-width: 600px) {
+  .filters { grid-template-columns: 2fr 1fr; }
+}
